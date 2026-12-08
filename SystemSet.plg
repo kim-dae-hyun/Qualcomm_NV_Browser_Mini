@@ -1,0 +1,64 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: SystemSet - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x412 /fo"Debug/SystemSet.res" /d "_DEBUG" /d "_AFXDLL" "G:\WinApi연습\SystemSet\SystemSet.rc"" 
+Creating temporary file "C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP134.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /FR"Debug/" /Fp"Debug/SystemSet.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"G:\WinApi연습\SystemSet\SystemSetDlg.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP134.tmp" 
+Creating temporary file "C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP135.tmp" with contents
+[
+Setupapi.lib /nologo /subsystem:windows /incremental:yes /pdb:"Debug/SystemSet.pdb" /debug /machine:I386 /out:"Debug/SystemSet.exe" /pdbtype:sept 
+".\Debug\InternalLogHelpDlg.obj"
+".\Debug\StdAfx.obj"
+".\Debug\SystemSet.obj"
+".\Debug\SystemSetDlg.obj"
+".\Debug\Async.obj"
+".\Debug\Commport.obj"
+".\Debug\EnumSerial.obj"
+".\Debug\LGComm.obj"
+".\Debug\PacketProcess.obj"
+".\Debug\Port.obj"
+".\Debug\BtnST.obj"
+".\Debug\WinXPButtonST.obj"
+".\Debug\SystemSet.res"
+]
+Creating command line "link.exe @C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP135.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+SystemSetDlg.cpp
+Linking...
+Creating temporary file "C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP136.tmp" with contents
+[
+/nologo /o"Debug/SystemSet.bsc" 
+".\Debug\StdAfx.sbr"
+".\Debug\InternalLogHelpDlg.sbr"
+".\Debug\SystemSet.sbr"
+".\Debug\SystemSetDlg.sbr"
+".\Debug\Async.sbr"
+".\Debug\Commport.sbr"
+".\Debug\EnumSerial.sbr"
+".\Debug\LGComm.sbr"
+".\Debug\PacketProcess.sbr"
+".\Debug\Port.sbr"
+".\Debug\BtnST.sbr"
+".\Debug\WinXPButtonST.sbr"]
+Creating command line "bscmake.exe @C:\DOCUME~1\JINDAX~1\LOCALS~1\Temp\RSP136.tmp"
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+SystemSet.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

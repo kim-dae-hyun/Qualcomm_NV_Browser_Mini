@@ -1,0 +1,246 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\SystemSet.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\idr_main.ico"
+IDI_ICON_CONNECT        ICON                    "res\\Connect.ico"
+IDI_ICON_DISCONNECT     ICON                    "res\\Disconnect.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_INTERNALLOG_CONFIG_DIALOG DIALOGEX 0, 0, 343, 365
+STYLE DS_SETFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "SystemSet"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "Port",IDC_PORT_CHOICE,10,6,329,31
+    CONTROL         "OFF",IDC_RADIO_UART,"Button",BS_AUTORADIOBUTTON | WS_GROUP,21,20,38,12
+    CONTROL         "USB",IDC_RADIO_USB,"Button",BS_AUTORADIOBUTTON,65,19,28,12
+    EDITTEXT        IDC_EDIT_INTERNAL_LOG,6,46,192,284,ES_MULTILINE | ES_WANTRETURN | WS_VSCROLL
+    EDITTEXT        IDC_EDIT_STATUS,3,345,336,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "CONNECT",IDC_CONNECT,218,16,53,17
+    PUSHBUTTON      "DISCONNECT",IDC_DISCONNECT,279,16,50,17
+    PUSHBUTTON      "Get Prefer Mode",IDC_GET_MODE_PREF,205,48,66,18
+    PUSHBUTTON      "Get NetSel Mode",IDC_GET_NET_SEL_MODE_PREF,205,96,66,18
+    PUSHBUTTON      "Get Prefer Acq",IDC_GET_ACQ_ORDER_PREF,205,72,66,18
+    PUSHBUTTON      "Get Srv Domain",IDC_GET_SVC_DOMAIN_PREF,205,120,66,18
+    PUSHBUTTON      "Reset",IDC_Reset,278,322,59,16
+    PUSHBUTTON      "Set Prefer Mode",IDC_SET_MODE_PREF,273,48,66,18
+    PUSHBUTTON      "Set Prefer Acq",IDC_SET_ACQ_ORDER_PREF,273,72,66,18
+    PUSHBUTTON      "Set NetSel Mode",IDC_SET_NET_SEL_MODE_PREF,273,96,66,18
+    PUSHBUTTON      "Set Srv Domain",IDC_SET_SVC_DOMAIN_PREF,273,120,66,18
+    PUSHBUTTON      "Get Security",IDC_GET_SECURITY,205,144,66,18
+    PUSHBUTTON      "Set Security",IDC_SET_SECURITY,273,144,66,18
+    PUSHBUTTON      "Get Band Pref",IDC_GET_BAND_PREF,205,168,66,18
+    PUSHBUTTON      "Set Band Pref",IDC_SET_BAND_PREF,273,168,66,18
+    PUSHBUTTON      "Get GCF Flag",IDC_GET_WCDMA_CH,205,192,66,18
+    PUSHBUTTON      "Set GCF Flag",IDC_SET_WCDMA_CH,273,192,66,18
+    PUSHBUTTON      "Get Rx Diversity",IDC_GET_RX_DIVERSITY,205,216,66,18
+    PUSHBUTTON      "Set Rx Diversity",IDC_SET_RX_DIVERSITY,273,216,66,18
+    PUSHBUTTON      "Get Test Mode",IDC_GET_TEST_MODE,205,240,66,18
+    PUSHBUTTON      "Set Test Mode",IDC_SET_TEST_MODE,273,240,66,18
+    EDITTEXT        IDC_EDIT_NVITEM_ID,231,274,39,12,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "NV ID",IDC_STATIC,207,277,19,8
+    LTEXT           "Type",IDC_STATIC,273,277,18,8
+    COMBOBOX        IDC_COMBO_NV_DATA_TYPE,292,274,47,115,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Get NV",IDC_BUTTON_GET_NV,205,293,66,18
+    GROUPBOX        "General NV",IDC_STATIC,202,264,140,51
+    PUSHBUTTON      "Set NV",IDC_BUTTON_SET_NV,273,293,66,18
+    COMBOBOX        IDC_COMBO_USB_PORT,109,17,40,68,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Factory Reset",IDC_Factory,208,322,59,16,NOT WS_VISIBLE
+END
+
+IDD_ABOUTBOX DIALOG 0, 0, 187, 42
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SystemSet 정보"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,7,50,14
+    LTEXT           "System Set Program 버전 1.0",IDC_STATIC,10,9,118,11
+    LTEXT           "Copyright(C) dehyun.kim@lge.com",IDC_STATIC,11,22,118,11
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "FileDescription", "SystemSet MFC 응용 프로그램"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "SystemSet"
+            VALUE "LegalCopyright", "Copyright (C) 2008"
+            VALUE "OriginalFilename", "SystemSet.EXE"
+            VALUE "ProductName", "SystemSet 응용 프로그램"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_INTERNALLOG_CONFIG_DIALOG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 364
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 35
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP_DIALOG       BITMAP                  "res\\bitmap4.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_INTERNALLOG_CONFIG_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "SystemSet 정보(&A)..."
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\SystemSet.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
